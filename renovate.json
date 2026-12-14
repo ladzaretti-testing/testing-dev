@@ -1,4 +1,13 @@
 {
   "dependencyDashboard": true
-  
+  "packageRules": [
+    {
+      "matchManagers": ["dockerfile"],
+      "postUpgradeTasks": {
+        "commands": ["bash scripts/post-upgrade.sh"],
+        "executionMode": "branch",
+        "fileFilters": []
+      }
+    }
+  ]
 }
